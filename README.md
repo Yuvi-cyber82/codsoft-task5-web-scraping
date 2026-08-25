@@ -179,10 +179,3 @@ If you point this at a different site, re-read that site's robots.txt and terms
 first — permission is specific to a site, not a general property of scrapers.
 
 ---
-
-## Submission checklist
-
-- [ ] Push to GitHub (add as `Task-5` inside your existing `CODSOFT` repo)
-- [ ] Record a demo showing the scraper running and the Excel output
-- [ ] Post on LinkedIn, tag **@CodSoft**, use **#codsoft**
-- [ ] Submit the repo link in the CodSoft form
