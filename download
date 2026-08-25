@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+# Cached HTML is reproducible and bulky; the cleaned dataset is committed instead.
+data/cache/

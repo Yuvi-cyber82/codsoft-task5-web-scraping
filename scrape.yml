@@ -1,0 +1,62 @@
+name: Weekly PyPI scrape
+
+# The bonus asks for the scraping process to be automated. This runs the whole
+# pipeline every Monday morning (IST) and commits the refreshed dataset and
+# exports back to the repository, so the data never goes stale by hand.
+
+on:
+  schedule:
+    # 03:30 UTC = 09:00 IST every Monday
+    - cron: "30 3 * * 1"
+  workflow_dispatch:        # also runnable on demand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scrape, clean, analyse and export
+        # --refresh bypasses the disk cache so the run fetches live pages.
+        # The delay is deliberately kept polite even in CI.
+        run: |
+          python src/scraper.py --refresh --delay 2.0
+          python src/clean.py
+          python src/analyze.py
+          python src/export.py
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data charts reports
+          if git diff --staged --quiet; then
+            echo "Nothing changed since the last run."
+          else
+            git commit -m "Automated scrape: $(date -u +'%Y-%m-%d')"
+            git push
+          fi
+
+      - name: Upload the dataset as a build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pypi-dataset
+          path: |
+            data/packages_clean.csv
+            data/exports/
+          retention-days: 30

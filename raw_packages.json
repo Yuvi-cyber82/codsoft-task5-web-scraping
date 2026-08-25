@@ -1,0 +1,3483 @@
+[
+  {
+    "package": "requests",
+    "scraped_at": "2026-08-24T20:38:14.808239+00:00",
+    "name": "requests",
+    "version": "2.34.2",
+    "summary": "Python HTTP for Humans.",
+    "released": "2026-05-14T19:25:26+0000",
+    "maintainer_count": 3,
+    "license_raw": "Apache Software License (Apache-2.0)",
+    "requires_raw": "Python >=3.10",
+    "author": "Kenneth Reitz",
+    "project_links": {
+      "Source": "https://github.com/psf/requests",
+      "Documentation": "https://requests.readthedocs.io"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: Apache Software License"
+      ],
+      "Natural Language": [
+        "English"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15",
+        "Python :: Free Threading :: 2 - Beta",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP",
+        "Software Development :: Libraries"
+      ]
+    },
+    "description_chars": 3291,
+    "github_stars": null
+  },
+  {
+    "package": "urllib3",
+    "scraped_at": "2026-08-24T20:38:14.919554+00:00",
+    "name": "urllib3",
+    "version": "2.7.0",
+    "summary": "HTTP library with thread-safe connection pooling, file post, and more.",
+    "released": "2026-05-07T16:13:17+0000",
+    "maintainer_count": 3,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Andrey Petrov",
+    "project_links": {
+      "Changelog": "https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+      "Code": "https://github.com/urllib3/urllib3",
+      "Issue tracker": "https://github.com/urllib3/urllib3/issues",
+      "Documentation": "https://urllib3.readthedocs.io"
+    },
+    "classifiers": {
+      "Environment": [
+        "Web Environment"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Free Threading :: 2 - Beta",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP",
+        "Software Development :: Libraries"
+      ]
+    },
+    "description_chars": 3770,
+    "github_stars": null
+  },
+  {
+    "package": "flask",
+    "scraped_at": "2026-08-24T20:38:14.983762+00:00",
+    "name": "Flask",
+    "version": "3.1.3",
+    "summary": "A simple framework for building complex web applications.",
+    "released": "2026-02-19T05:00:56+0000",
+    "maintainer_count": null,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.9",
+    "author": null,
+    "project_links": {
+      "Source": "https://github.com/pallets/flask/",
+      "Changes": "https://flask.palletsprojects.com/page/changes/",
+      "Chat": "https://discord.gg/pallets",
+      "Documentation": "https://flask.palletsprojects.com/",
+      "Donate": "https://palletsprojects.com/donate"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Framework": [
+        "Flask"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP :: Dynamic Content",
+        "Internet :: WWW/HTTP :: WSGI",
+        "Internet :: WWW/HTTP :: WSGI :: Application",
+        "Software Development :: Libraries :: Application Frameworks"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 2416,
+    "github_stars": null
+  },
+  {
+    "package": "django",
+    "scraped_at": "2026-08-24T20:38:15.190582+00:00",
+    "name": "Django",
+    "version": "6.1",
+    "summary": "A high-level Python web framework that encourages rapid development and clean, pragmatic design.",
+    "released": "2026-08-05T19:21:47+0000",
+    "maintainer_count": null,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.12",
+    "author": "Django Software Foundation",
+    "project_links": {
+      "Documentation": "https://docs.djangoproject.com/",
+      "Funding": "https://www.djangoproject.com/fundraising/",
+      "Homepage": "https://www.djangoproject.com/",
+      "Release notes": "https://docs.djangoproject.com/en/stable/releases/",
+      "Source": "https://github.com/django/django",
+      "Tracker": "https://code.djangoproject.com/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Framework": [
+        "Django"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP",
+        "Internet :: WWW/HTTP :: Dynamic Content",
+        "Internet :: WWW/HTTP :: WSGI",
+        "Software Development :: Libraries :: Application Frameworks",
+        "Software Development :: Libraries :: Python Modules"
+      ]
+    },
+    "description_chars": 2717,
+    "github_stars": null
+  },
+  {
+    "package": "fastapi",
+    "scraped_at": "2026-08-24T20:38:15.441596+00:00",
+    "name": "fastapi",
+    "version": "0.141.1",
+    "summary": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+    "released": "2026-07-29T17:18:04+0000",
+    "maintainer_count": 1,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Sebasti\u00e1n Ram\u00edrez",
+    "project_links": {
+      "Homepage": "https://github.com/fastapi/fastapi",
+      "Issues": "https://github.com/fastapi/fastapi/issues",
+      "Repository": "https://github.com/fastapi/fastapi",
+      "Changelog": "https://fastapi.tiangolo.com/release-notes/",
+      "Documentation": "https://fastapi.tiangolo.com/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "4 - Beta"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Framework": [
+        "AsyncIO",
+        "FastAPI",
+        "Pydantic",
+        "Pydantic :: 2"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Information Technology",
+        "System Administrators"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Internet",
+        "Internet :: WWW/HTTP",
+        "Internet :: WWW/HTTP :: HTTP Servers",
+        "Software Development",
+        "Software Development :: Libraries",
+        "Software Development :: Libraries :: Application Frameworks",
+        "Software Development :: Libraries :: Python Modules"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 15014,
+    "github_stars": null
+  },
+  {
+    "package": "starlette",
+    "scraped_at": "2026-08-24T20:38:15.598433+00:00",
+    "name": "starlette",
+    "version": "1.6.0",
+    "summary": "The little ASGI library that shines.",
+    "released": "2026-08-08T18:27:56+0000",
+    "maintainer_count": 2,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Tom Christie",
+    "project_links": {
+      "Homepage": "https://github.com/Kludex/starlette",
+      "Source": "https://github.com/Kludex/starlette",
+      "Changelog": "https://starlette.dev/release-notes/",
+      "Documentation": "https://starlette.dev/",
+      "Funding": "https://github.com/sponsors/Kludex"
+    },
+    "classifiers": {
+      "Development Status": [
+        "3 - Alpha"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Framework": [
+        "AnyIO"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP"
+      ]
+    },
+    "description_chars": 3858,
+    "github_stars": null
+  },
+  {
+    "package": "httpx",
+    "scraped_at": "2026-08-24T20:38:15.690848+00:00",
+    "name": "httpx",
+    "version": "0.28.1",
+    "summary": "The next generation HTTP client.",
+    "released": "2024-12-06T15:37:21+0000",
+    "maintainer_count": 2,
+    "license_raw": "BSD License (BSD-3-Clause)",
+    "requires_raw": "Python >=3.8",
+    "author": "Tom Christie",
+    "project_links": {
+      "Changelog": "https://github.com/encode/httpx/blob/master/CHANGELOG.md",
+      "Documentation": "https://www.python-httpx.org",
+      "Homepage": "https://github.com/encode/httpx",
+      "Source": "https://github.com/encode/httpx"
+    },
+    "classifiers": {
+      "Development Status": [
+        "4 - Beta"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Framework": [
+        "AsyncIO",
+        "Trio"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: BSD License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP"
+      ]
+    },
+    "description_chars": 4084,
+    "github_stars": null
+  },
+  {
+    "package": "aiohttp",
+    "scraped_at": "2026-08-24T20:38:16.160182+00:00",
+    "name": "aiohttp",
+    "version": "3.14.3",
+    "summary": "Async http client/server framework (asyncio)",
+    "released": "2026-07-23T01:52:08+0000",
+    "maintainer_count": 5,
+    "license_raw": "Apache-2.0 AND MIT",
+    "requires_raw": "Python >=3.10",
+    "author": null,
+    "project_links": {
+      "CI: GitHub Actions": "https://github.com/aio-libs/aiohttp/actions?query=workflow%3ACI",
+      "GitHub: issues": "https://github.com/aio-libs/aiohttp/issues",
+      "GitHub: repo": "https://github.com/aio-libs/aiohttp",
+      "Homepage": "https://github.com/aio-libs/aiohttp",
+      "Chat: Matrix": "https://matrix.to/#/#aio-libs:matrix.org",
+      "Chat: Matrix Space": "https://matrix.to/#/#aio-libs-space:matrix.org",
+      "Coverage: codecov": "https://codecov.io/github/aio-libs/aiohttp",
+      "Docs: Changelog": "https://docs.aiohttp.org/en/stable/changes.html",
+      "Docs: RTD": "https://docs.aiohttp.org"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Framework": [
+        "AsyncIO"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "Microsoft :: Windows",
+        "POSIX"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP"
+      ]
+    },
+    "description_chars": 3920,
+    "github_stars": null
+  },
+  {
+    "package": "werkzeug",
+    "scraped_at": "2026-08-24T20:38:16.445061+00:00",
+    "name": "Werkzeug",
+    "version": "3.1.8",
+    "summary": "The comprehensive WSGI web application library.",
+    "released": "2026-04-02T18:49:12+0000",
+    "maintainer_count": null,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.9",
+    "author": null,
+    "project_links": {
+      "Source": "https://github.com/pallets/werkzeug/",
+      "Changes": "https://werkzeug.palletsprojects.com/page/changes/",
+      "Chat": "https://discord.gg/pallets",
+      "Documentation": "https://werkzeug.palletsprojects.com/",
+      "Donate": "https://palletsprojects.com/donate"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP :: Dynamic Content",
+        "Internet :: WWW/HTTP :: WSGI",
+        "Internet :: WWW/HTTP :: WSGI :: Application",
+        "Internet :: WWW/HTTP :: WSGI :: Middleware",
+        "Software Development :: Libraries :: Application Frameworks"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 3494,
+    "github_stars": null
+  },
+  {
+    "package": "jinja2",
+    "scraped_at": "2026-08-24T20:38:16.508223+00:00",
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "summary": "A very fast and expressive template engine.",
+    "released": "2025-03-05T20:05:00+0000",
+    "maintainer_count": null,
+    "license_raw": "BSD License",
+    "requires_raw": "Python >=3.7",
+    "author": null,
+    "project_links": {
+      "Source": "https://github.com/pallets/jinja/",
+      "Changes": "https://jinja.palletsprojects.com/changes/",
+      "Chat": "https://discord.gg/pallets",
+      "Documentation": "https://jinja.palletsprojects.com/",
+      "Donate": "https://palletsprojects.com/donate"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: BSD License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP :: Dynamic Content",
+        "Text Processing :: Markup :: HTML"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 2698,
+    "github_stars": null
+  },
+  {
+    "package": "gunicorn",
+    "scraped_at": "2026-08-24T20:38:16.592531+00:00",
+    "name": "gunicorn",
+    "version": "26.2.0",
+    "summary": "WSGI HTTP Server for UNIX",
+    "released": "2026-08-24T15:05:57+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Benoit Chesneau",
+    "project_links": {
+      "Changelog": "https://gunicorn.org/news/",
+      "Documentation": "https://gunicorn.org",
+      "Homepage": "https://gunicorn.org",
+      "Issue tracker": "https://github.com/benoitc/gunicorn/issues",
+      "Source code": "https://github.com/benoitc/gunicorn"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Other Environment"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "POSIX"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Internet",
+        "Internet :: WWW/HTTP",
+        "Internet :: WWW/HTTP :: Dynamic Content",
+        "Internet :: WWW/HTTP :: WSGI",
+        "Internet :: WWW/HTTP :: WSGI :: Server",
+        "Software Development :: Libraries :: Python Modules",
+        "Utilities"
+      ]
+    },
+    "description_chars": 2448,
+    "github_stars": null
+  },
+  {
+    "package": "uvicorn",
+    "scraped_at": "2026-08-24T20:38:16.758481+00:00",
+    "name": "uvicorn",
+    "version": "0.52.4",
+    "summary": "The lightning-fast ASGI server.",
+    "released": "2026-08-19T06:27:40+0000",
+    "maintainer_count": 2,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Tom Christie",
+    "project_links": {
+      "Source": "https://github.com/Kludex/uvicorn",
+      "Changelog": "https://uvicorn.dev/release-notes",
+      "Funding": "https://github.com/sponsors/encode",
+      "Homepage": "https://uvicorn.dev/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "4 - Beta"
+      ],
+      "Environment": [
+        "Web Environment"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP"
+      ]
+    },
+    "description_chars": 4549,
+    "github_stars": null
+  },
+  {
+    "package": "numpy",
+    "scraped_at": "2026-08-24T20:38:17.081286+00:00",
+    "name": "numpy",
+    "version": "2.5.2",
+    "summary": "Fundamental package for array computing in Python",
+    "released": "2026-08-09T13:44:51+0000",
+    "maintainer_count": 2,
+    "license_raw": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 View SPDX License List",
+    "requires_raw": "Python >=3.12",
+    "author": "Travis E. Oliphant et al.",
+    "project_links": {
+      "documentation": "https://numpy.org/doc/",
+      "download": "https://pypi.org/project/numpy/#files",
+      "homepage": "https://numpy.org",
+      "release notes": "https://numpy.org/doc/stable/release",
+      "source": "https://github.com/numpy/numpy",
+      "tracker": "https://github.com/numpy/numpy/issues"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Science/Research"
+      ],
+      "Operating System": [
+        "MacOS",
+        "Microsoft :: Windows",
+        "POSIX",
+        "Unix"
+      ],
+      "Programming Language": [
+        "C",
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15",
+        "Python :: Implementation :: CPython"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Software Development"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 3541,
+    "github_stars": null
+  },
+  {
+    "package": "pandas",
+    "scraped_at": "2026-08-24T20:38:17.385152+00:00",
+    "name": "pandas",
+    "version": "3.0.5",
+    "summary": "Powerful data structures for data analysis, time series, and statistics",
+    "released": "2026-07-22T22:17:48+0000",
+    "maintainer_count": 3,
+    "license_raw": "BSD License (BSD 3-Clause License)",
+    "requires_raw": "Python >=3.11",
+    "author": "The Pandas Development Team",
+    "project_links": {
+      "repository": "https://github.com/pandas-dev/pandas",
+      "documentation": "https://pandas.pydata.org/docs/",
+      "homepage": "https://pandas.pydata.org"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: BSD License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Cython",
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Scientific/Engineering"
+      ]
+    },
+    "description_chars": 6868,
+    "github_stars": null
+  },
+  {
+    "package": "scipy",
+    "scraped_at": "2026-08-24T20:38:17.639487+00:00",
+    "name": "scipy",
+    "version": "1.18.1",
+    "summary": "Fundamental algorithms for scientific computing in Python",
+    "released": "2026-08-21T23:23:44+0000",
+    "maintainer_count": 6,
+    "license_raw": "BSD License (Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.)",
+    "requires_raw": "Python >=3.12",
+    "author": null,
+    "project_links": {
+      "documentation": "https://docs.scipy.org/doc/scipy/",
+      "download": "https://github.com/scipy/scipy/releases",
+      "homepage": "https://scipy.org/",
+      "source": "https://github.com/scipy/scipy",
+      "tracker": "https://github.com/scipy/scipy/issues"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: BSD License"
+      ],
+      "Operating System": [
+        "MacOS",
+        "Microsoft :: Windows",
+        "POSIX",
+        "POSIX :: Linux",
+        "Unix"
+      ],
+      "Programming Language": [
+        "C",
+        "Python",
+        "Python :: 3",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Software Development :: Libraries"
+      ]
+    },
+    "description_chars": 3305,
+    "github_stars": null
+  },
+  {
+    "package": "matplotlib",
+    "scraped_at": "2026-08-24T20:38:17.940300+00:00",
+    "name": "matplotlib",
+    "version": "3.11.1",
+    "summary": "Python plotting package",
+    "released": "2026-07-18T03:38:03+0000",
+    "maintainer_count": 3,
+    "license_raw": "Python Software Foundation License (License agreement for matplotlib versions 1.3.0 and later)",
+    "requires_raw": "Python >=3.11",
+    "author": "John D. Hunter, Michael Droettboom",
+    "project_links": {
+      "Bug Tracker": "https://github.com/matplotlib/matplotlib/issues",
+      "Documentation": "https://matplotlib.org",
+      "Donate": "https://numfocus.org/donate-to-matplotlib",
+      "Download": "https://matplotlib.org/stable/install/index.html",
+      "Forum": "https://discourse.matplotlib.org/",
+      "Homepage": "https://matplotlib.org",
+      "Source Code": "https://github.com/matplotlib/matplotlib"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Framework": [
+        "Matplotlib"
+      ],
+      "Intended Audience": [
+        "Education",
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: Python Software Foundation License"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Scientific/Engineering :: Visualization"
+      ]
+    },
+    "description_chars": 2228,
+    "github_stars": null
+  },
+  {
+    "package": "seaborn",
+    "scraped_at": "2026-08-24T20:38:18.061219+00:00",
+    "name": "seaborn",
+    "version": "0.13.2",
+    "summary": "Statistical data visualization",
+    "released": "2024-01-25T13:21:49+0000",
+    "maintainer_count": 1,
+    "license_raw": "BSD License",
+    "requires_raw": "Python >=3.8",
+    "author": "Michael Waskom",
+    "project_links": {
+      "Docs": "http://seaborn.pydata.org",
+      "Source": "https://github.com/mwaskom/seaborn"
+    },
+    "classifiers": {
+      "Framework": [
+        "Matplotlib"
+      ],
+      "Intended Audience": [
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: BSD License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12"
+      ],
+      "Topic": [
+        "Multimedia :: Graphics",
+        "Scientific/Engineering :: Visualization"
+      ]
+    },
+    "description_chars": 2714,
+    "github_stars": null
+  },
+  {
+    "package": "plotly",
+    "scraped_at": "2026-08-24T20:38:18.193543+00:00",
+    "name": "plotly",
+    "version": "6.9.0",
+    "summary": "An open-source interactive data visualization library for Python",
+    "released": "2026-07-09T14:55:55+0000",
+    "maintainer_count": 8,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.8",
+    "author": "Chris P",
+    "project_links": {
+      "Changelog": "https://github.com/plotly/plotly.py/blob/main/CHANGELOG.md",
+      "Documentation": "https://plotly.com/python/",
+      "GitHub": "https://github.com/plotly/plotly.py",
+      "Homepage": "https://plotly.com/python/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Programming Language": [
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13"
+      ],
+      "Topic": [
+        "Scientific/Engineering :: Visualization"
+      ]
+    },
+    "description_chars": 3066,
+    "github_stars": null
+  },
+  {
+    "package": "scikit-learn",
+    "scraped_at": "2026-08-24T20:38:18.398243+00:00",
+    "name": "scikit-learn",
+    "version": "1.9.0",
+    "summary": "A set of python modules for machine learning and data mining",
+    "released": "2026-06-02T11:53:05+0000",
+    "maintainer_count": 9,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.11",
+    "author": null,
+    "project_links": {
+      "source": "https://github.com/scikit-learn/scikit-learn",
+      "tracker": "https://github.com/scikit-learn/scikit-learn/issues",
+      "download": "https://pypi.org/project/scikit-learn/#files",
+      "homepage": "https://scikit-learn.org",
+      "release notes": "https://scikit-learn.org/stable/whats_new"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Science/Research"
+      ],
+      "Operating System": [
+        "MacOS",
+        "Microsoft :: Windows",
+        "POSIX",
+        "Unix"
+      ],
+      "Programming Language": [
+        "C",
+        "Python",
+        "Python :: 3",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Software Development"
+      ]
+    },
+    "description_chars": 5619,
+    "github_stars": null
+  },
+  {
+    "package": "statsmodels",
+    "scraped_at": "2026-08-24T20:38:18.530627+00:00",
+    "name": "statsmodels",
+    "version": "0.14.6",
+    "summary": "Statistical computations and models for Python",
+    "released": "2025-12-05T19:27:35+0000",
+    "maintainer_count": 5,
+    "license_raw": "BSD License (BSD License)",
+    "requires_raw": "Python >=3.9",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://www.statsmodels.org/",
+      "Bug Tracker": "https://github.com/statsmodels/statsmodels/issues",
+      "Documentation": "https://www.statsmodels.org/stable/index.html",
+      "Source Code": "https://github.com/statsmodels/statsmodels"
+    },
+    "classifiers": {
+      "Development Status": [
+        "4 - Beta"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "End Users/Desktop",
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: BSD License"
+      ],
+      "Natural Language": [
+        "English"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Cython",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13"
+      ],
+      "Topic": [
+        "Office/Business :: Financial",
+        "Scientific/Engineering"
+      ]
+    },
+    "description_chars": 5376,
+    "github_stars": null
+  },
+  {
+    "package": "sympy",
+    "scraped_at": "2026-08-24T20:38:18.612779+00:00",
+    "name": "sympy",
+    "version": "1.14.0",
+    "summary": "Computer algebra system (CAS) in Python",
+    "released": "2025-04-27T18:04:59+0000",
+    "maintainer_count": 3,
+    "license_raw": "BSD License (BSD)",
+    "requires_raw": "Python >=3.9",
+    "author": "SymPy development team",
+    "project_links": {
+      "Source": "https://github.com/sympy/sympy",
+      "Homepage": "https://sympy.org"
+    },
+    "classifiers": {
+      "License": [
+        "OSI Approved :: BSD License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Scientific/Engineering :: Mathematics",
+        "Scientific/Engineering :: Physics"
+      ]
+    },
+    "description_chars": 10411,
+    "github_stars": null
+  },
+  {
+    "package": "polars",
+    "scraped_at": "2026-08-24T20:38:18.842060+00:00",
+    "name": "polars",
+    "version": "1.44.0",
+    "summary": "Blazingly fast DataFrame library",
+    "released": "2026-08-24T09:36:22+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT License (Copyright (c) 2025 Ritchie Vink)",
+    "requires_raw": "Python >=3.10",
+    "author": "Ritchie Vink",
+    "project_links": {
+      "Changelog": "https://github.com/pola-rs/polars/releases",
+      "Repository": "https://github.com/pola-rs/polars",
+      "Documentation": "https://docs.pola.rs/api/python/stable/reference/index.html",
+      "Homepage": "https://www.pola.rs/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Rust"
+      ],
+      "Topic": [
+        "Scientific/Engineering"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 5527,
+    "github_stars": null
+  },
+  {
+    "package": "pyarrow",
+    "scraped_at": "2026-08-24T20:38:19.023624+00:00",
+    "name": "pyarrow",
+    "version": "25.0.1",
+    "summary": "Python library for Apache Arrow",
+    "released": "2026-08-10T12:36:33+0000",
+    "maintainer_count": 9,
+    "license_raw": "Apache-2.0 View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": null,
+    "project_links": {
+      "Documentation": "https://arrow.apache.org/docs/python",
+      "Homepage": "https://arrow.apache.org/",
+      "Issues": "https://github.com/apache/arrow/issues",
+      "Repository": "https://github.com/apache/arrow"
+    },
+    "classifiers": {
+      "Programming Language": [
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Free Threading :: 2 - Beta"
+      ]
+    },
+    "description_chars": 1494,
+    "github_stars": null
+  },
+  {
+    "package": "dask",
+    "scraped_at": "2026-08-24T20:38:19.213528+00:00",
+    "name": "dask",
+    "version": "2026.8.0",
+    "summary": "Parallel PyData with Task Scheduling",
+    "released": "2026-08-24T19:21:23+0000",
+    "maintainer_count": 8,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://github.com/dask/dask/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Science/Research"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Free Threading :: 1 - Unstable"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "System :: Distributed Computing"
+      ]
+    },
+    "description_chars": 1522,
+    "github_stars": null
+  },
+  {
+    "package": "torch",
+    "scraped_at": "2026-08-24T20:38:19.331545+00:00",
+    "name": "torch",
+    "version": "2.13.0",
+    "summary": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+    "released": "2026-07-08T16:01:59+0000",
+    "maintainer_count": 4,
+    "license_raw": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "PyTorch Team",
+    "project_links": {
+      "Documentation": "https://pytorch.org/docs",
+      "Forum": "https://discuss.pytorch.org",
+      "Homepage": "https://pytorch.org",
+      "Issue Tracker": "https://github.com/pytorch/pytorch/issues",
+      "Repository": "https://github.com/pytorch/pytorch"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Education",
+        "Science/Research"
+      ],
+      "Programming Language": [
+        "C++",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Scientific/Engineering :: Artificial Intelligence",
+        "Scientific/Engineering :: Mathematics",
+        "Software Development",
+        "Software Development :: Libraries",
+        "Software Development :: Libraries :: Python Modules"
+      ]
+    },
+    "description_chars": 22581,
+    "github_stars": null
+  },
+  {
+    "package": "tensorflow",
+    "scraped_at": "2026-08-24T20:38:19.450811+00:00",
+    "name": "tensorflow",
+    "version": "2.21.0",
+    "summary": "TensorFlow is an open source machine learning framework for everyone.",
+    "released": "2026-03-06T17:22:21+0000",
+    "maintainer_count": 2,
+    "license_raw": "Apache Software License (Apache 2.0)",
+    "requires_raw": "Python >=3.10",
+    "author": "Google Inc.",
+    "project_links": {
+      "Homepage": "https://www.tensorflow.org/",
+      "Download": "https://github.com/tensorflow/tensorflow/tags"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "GPU :: NVIDIA CUDA :: 12",
+        "GPU :: NVIDIA CUDA :: 12 :: 12.2"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Education",
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: Apache Software License"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Scientific/Engineering :: Artificial Intelligence",
+        "Scientific/Engineering :: Mathematics",
+        "Software Development",
+        "Software Development :: Libraries",
+        "Software Development :: Libraries :: Python Modules"
+      ]
+    },
+    "description_chars": 1566,
+    "github_stars": null
+  },
+  {
+    "package": "keras",
+    "scraped_at": "2026-08-24T20:38:19.548278+00:00",
+    "name": "keras",
+    "version": "3.15.1",
+    "summary": "Multi-backend Keras",
+    "released": "2026-07-29T18:20:12+0000",
+    "maintainer_count": 4,
+    "license_raw": "Apache License 2.0",
+    "requires_raw": "Python >=3.11",
+    "author": "Keras team",
+    "project_links": {
+      "Home": "https://keras.io/",
+      "Repository": "https://github.com/keras-team/keras"
+    },
+    "classifiers": {
+      "Development Status": [
+        "4 - Beta"
+      ],
+      "Intended Audience": [
+        "Science/Research"
+      ],
+      "Operating System": [
+        "MacOS",
+        "Unix"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.11",
+        "Python :: 3.12"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Software Development"
+      ]
+    },
+    "description_chars": 5458,
+    "github_stars": null
+  },
+  {
+    "package": "transformers",
+    "scraped_at": "2026-08-24T20:38:19.728431+00:00",
+    "name": "transformers",
+    "version": "5.15.1",
+    "summary": "Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+    "released": "2026-08-19T11:28:16+0000",
+    "maintainer_count": 6,
+    "license_raw": "Apache 2.0 License",
+    "requires_raw": "Python >=3.10.0",
+    "author": "The Hugging Face team (past and future) with the help of all our contributors (https://github.com/huggingface/transformers/graphs/contributors)",
+    "project_links": {
+      "Homepage": "https://github.com/huggingface/transformers"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Education",
+        "Science/Research"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Scientific/Engineering :: Artificial Intelligence"
+      ]
+    },
+    "description_chars": 11605,
+    "github_stars": null
+  },
+  {
+    "package": "xgboost",
+    "scraped_at": "2026-08-24T20:38:19.851089+00:00",
+    "name": "xgboost",
+    "version": "3.4.1",
+    "summary": "XGBoost Python Package",
+    "released": "2026-08-15T08:38:48+0000",
+    "maintainer_count": 3,
+    "license_raw": "Apache-2.0 View SPDX License List",
+    "requires_raw": "Python >=3.12",
+    "author": "Hyunsu Cho",
+    "project_links": {
+      "documentation": "https://xgboost.readthedocs.io/en/stable/",
+      "repository": "https://github.com/dmlc/xgboost"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 724,
+    "github_stars": null
+  },
+  {
+    "package": "lightgbm",
+    "scraped_at": "2026-08-24T20:38:19.925575+00:00",
+    "name": "lightgbm",
+    "version": "4.7.0",
+    "summary": "LightGBM Python-package",
+    "released": "2026-07-18T21:00:35+0000",
+    "maintainer_count": 3,
+    "license_raw": null,
+    "requires_raw": "Python >=3.10",
+    "author": null,
+    "project_links": {
+      "changelog": "https://github.com/lightgbm-org/LightGBM/releases",
+      "documentation": "https://lightgbm.readthedocs.io/en/latest/",
+      "homepage": "https://github.com/lightgbm-org/LightGBM",
+      "repository": "https://github.com/lightgbm-org/LightGBM.git"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Science/Research"
+      ],
+      "Natural Language": [
+        "English"
+      ],
+      "Operating System": [
+        "MacOS",
+        "Microsoft :: Windows",
+        "POSIX",
+        "Unix"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Scientific/Engineering :: Artificial Intelligence"
+      ]
+    },
+    "description_chars": 11718,
+    "github_stars": null
+  },
+  {
+    "package": "opencv-python",
+    "scraped_at": "2026-08-24T20:38:20.015229+00:00",
+    "name": "opencv-python",
+    "version": "5.0.0.93",
+    "summary": "Wrapper package for OpenCV python bindings.",
+    "released": "2026-07-02T05:49:54+0000",
+    "maintainer_count": 4,
+    "license_raw": "Apache Software License (Apache 2.0)",
+    "requires_raw": "Python >=3.6",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://github.com/opencv/opencv-python"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Education",
+        "Information Technology",
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: Apache Software License"
+      ],
+      "Operating System": [
+        "MacOS",
+        "Microsoft :: Windows",
+        "POSIX",
+        "Unix"
+      ],
+      "Programming Language": [
+        "C++",
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.6",
+        "Python :: 3.7",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Scientific/Engineering :: Image Recognition",
+        "Software Development"
+      ]
+    },
+    "description_chars": 15967,
+    "github_stars": null
+  },
+  {
+    "package": "pillow",
+    "scraped_at": "2026-08-24T20:38:20.301676+00:00",
+    "name": "pillow",
+    "version": "12.3.0",
+    "summary": "Python Imaging Library (fork)",
+    "released": "2026-07-01T11:53:27+0000",
+    "maintainer_count": 4,
+    "license_raw": "MIT-CMU View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Jeffrey 'Alex' Clark",
+    "project_links": {
+      "Changelog": "https://github.com/python-pillow/Pillow/releases",
+      "Source": "https://github.com/python-pillow/Pillow",
+      "Documentation": "https://pillow.readthedocs.io",
+      "Funding": "https://tidelift.com/subscription/pkg/pypi-pillow?utm_source=pypi-pillow&utm_medium=pypi",
+      "Homepage": "https://python-pillow.github.io",
+      "Mastodon": "https://fosstodon.org/@pillow",
+      "Release notes": "https://pillow.readthedocs.io/en/stable/releasenotes/index.html"
+    },
+    "classifiers": {
+      "Development Status": [
+        "6 - Mature"
+      ],
+      "Programming Language": [
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Multimedia :: Graphics",
+        "Multimedia :: Graphics :: Capture :: Digital Camera",
+        "Multimedia :: Graphics :: Capture :: Screen Capture",
+        "Multimedia :: Graphics :: Graphics Conversion",
+        "Multimedia :: Graphics :: Viewers"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 2573,
+    "github_stars": null
+  },
+  {
+    "package": "nltk",
+    "scraped_at": "2026-08-24T20:38:20.492414+00:00",
+    "name": "nltk",
+    "version": "3.10.3",
+    "summary": "Natural Language Toolkit",
+    "released": "2026-08-12T23:44:13+0000",
+    "maintainer_count": 5,
+    "license_raw": "Apache Software License (Apache License, Version 2.0)",
+    "requires_raw": "Python >=3.10",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://www.nltk.org/",
+      "Documentation": "https://www.nltk.org/",
+      "Issue Tracker": "https://github.com/nltk/nltk/issues",
+      "Source Code": "https://github.com/nltk/nltk"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Education",
+        "Information Technology",
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: Apache Software License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Scientific/Engineering",
+        "Scientific/Engineering :: Artificial Intelligence",
+        "Scientific/Engineering :: Human Machine Interfaces",
+        "Scientific/Engineering :: Information Analysis",
+        "Text Processing",
+        "Text Processing :: Filters",
+        "Text Processing :: General",
+        "Text Processing :: Indexing",
+        "Text Processing :: Linguistic"
+      ]
+    },
+    "description_chars": 1411,
+    "github_stars": null
+  },
+  {
+    "package": "spacy",
+    "scraped_at": "2026-08-24T20:38:20.721368+00:00",
+    "name": "spacy",
+    "version": "3.8.16",
+    "summary": "Industrial-strength Natural Language Processing (NLP) in Python",
+    "released": "2026-08-24T10:03:50+0000",
+    "maintainer_count": 3,
+    "license_raw": "MIT License (MIT)",
+    "requires_raw": "Python <3.15, >=3.9",
+    "author": "Explosion",
+    "project_links": {
+      "Homepage": "https://spacy.io",
+      "Release notes": "https://github.com/explosion/spaCy/releases",
+      "Source": "https://github.com/explosion/spaCy"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Science/Research"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "Microsoft :: Windows",
+        "POSIX :: Linux"
+      ],
+      "Programming Language": [
+        "Cython",
+        "Python :: 3",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Scientific/Engineering"
+      ]
+    },
+    "description_chars": 9513,
+    "github_stars": null
+  },
+  {
+    "package": "beautifulsoup4",
+    "scraped_at": "2026-08-24T20:38:20.861599+00:00",
+    "name": "beautifulsoup4",
+    "version": "4.15.0",
+    "summary": "Screen-scraping library",
+    "released": "2026-06-07T16:44:20+0000",
+    "maintainer_count": 1,
+    "license_raw": "MIT License (MIT License)",
+    "requires_raw": "Python >=3.7.0",
+    "author": "Leonard Richardson",
+    "project_links": {
+      "Download": "https://www.crummy.com/software/BeautifulSoup/bs4/download/",
+      "Homepage": "https://www.crummy.com/software/BeautifulSoup/bs4/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules",
+        "Text Processing :: Markup :: HTML",
+        "Text Processing :: Markup :: SGML",
+        "Text Processing :: Markup :: XML"
+      ]
+    },
+    "description_chars": 2606,
+    "github_stars": null
+  },
+  {
+    "package": "lxml",
+    "scraped_at": "2026-08-24T20:38:21.155030+00:00",
+    "name": "lxml",
+    "version": "6.1.2",
+    "summary": "Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.",
+    "released": "2026-08-19T04:58:15+0000",
+    "maintainer_count": 2,
+    "license_raw": "BSD-3-Clause",
+    "requires_raw": "Python >=3.8",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://lxml.de/",
+      "Bug Tracker": "https://bugs.launchpad.net/lxml",
+      "Source": "https://github.com/lxml/lxml"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Information Technology"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "C",
+        "Cython",
+        "Python :: 3",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules",
+        "Text Processing :: Markup :: HTML",
+        "Text Processing :: Markup :: XML"
+      ]
+    },
+    "description_chars": 2042,
+    "github_stars": null
+  },
+  {
+    "package": "scrapy",
+    "scraped_at": "2026-08-24T20:38:21.429639+00:00",
+    "name": "Scrapy",
+    "version": "2.18.0",
+    "summary": "A high-level Web Crawling and Web Scraping framework",
+    "released": "2026-08-20T15:15:37+0000",
+    "maintainer_count": 4,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Scrapy developers",
+    "project_links": {
+      "Source": "https://github.com/scrapy/scrapy",
+      "Tracker": "https://github.com/scrapy/scrapy/issues",
+      "Documentation": "https://docs.scrapy.org/",
+      "Homepage": "https://scrapy.org/",
+      "Release notes": "https://docs.scrapy.org/en/latest/news.html"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Framework": [
+        "Scrapy"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Internet :: WWW/HTTP",
+        "Software Development :: Libraries :: Application Frameworks",
+        "Software Development :: Libraries :: Python Modules"
+      ]
+    },
+    "description_chars": 1804,
+    "github_stars": null
+  },
+  {
+    "package": "selenium",
+    "scraped_at": "2026-08-24T20:38:21.555361+00:00",
+    "name": "selenium",
+    "version": "4.47.0",
+    "summary": "Official Python bindings for Selenium WebDriver",
+    "released": "2026-08-10T17:54:09+0000",
+    "maintainer_count": 5,
+    "license_raw": "Apache-2.0",
+    "requires_raw": "Python >=3.10",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://www.selenium.dev"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "Microsoft :: Windows",
+        "POSIX"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Software Development :: Libraries",
+        "Software Development :: Testing"
+      ]
+    },
+    "description_chars": 4645,
+    "github_stars": null
+  },
+  {
+    "package": "html5lib",
+    "scraped_at": "2026-08-24T20:38:21.691496+00:00",
+    "name": "html5lib",
+    "version": "1.1",
+    "summary": "HTML parser based on the WHATWG HTML specification",
+    "released": "2020-06-22T23:32:36+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT License (MIT License)",
+    "requires_raw": "Python >=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, !=3.4.*",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://github.com/html5lib/html5lib-python"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 2",
+        "Python :: 2.7",
+        "Python :: 3",
+        "Python :: 3.5",
+        "Python :: 3.6",
+        "Python :: 3.7",
+        "Python :: 3.8",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules",
+        "Text Processing :: Markup :: HTML"
+      ]
+    },
+    "description_chars": 13237,
+    "github_stars": null
+  },
+  {
+    "package": "parsel",
+    "scraped_at": "2026-08-24T20:38:21.737880+00:00",
+    "name": "parsel",
+    "version": "1.11.0",
+    "summary": "Parsel is a library to extract data from HTML and XML using XPath and CSS selectors",
+    "released": "2026-01-29T07:19:22+0000",
+    "maintainer_count": 3,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Scrapy project",
+    "project_links": {
+      "Homepage": "https://github.com/scrapy/parsel",
+      "Source": "https://github.com/scrapy/parsel",
+      "Tracker": "https://github.com/scrapy/parsel/issues",
+      "Documentation": "https://parsel.readthedocs.io/en/latest/",
+      "Release notes": "https://parsel.readthedocs.io/en/latest/history.html"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: BSD License"
+      ],
+      "Natural Language": [
+        "English"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Text Processing :: Markup",
+        "Text Processing :: Markup :: HTML",
+        "Text Processing :: Markup :: XML"
+      ]
+    },
+    "description_chars": 2384,
+    "github_stars": null
+  },
+  {
+    "package": "sqlalchemy",
+    "scraped_at": "2026-08-24T20:38:21.929684+00:00",
+    "name": "SQLAlchemy",
+    "version": "2.0.52",
+    "summary": "Database Abstraction Library",
+    "released": "2026-08-11T19:07:09+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT",
+    "requires_raw": "Python >=3.7",
+    "author": "Mike Bayer",
+    "project_links": {
+      "Homepage": "https://www.sqlalchemy.org",
+      "Documentation": "https://docs.sqlalchemy.org",
+      "Issue Tracker": "https://github.com/sqlalchemy/sqlalchemy/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3.7",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Database :: Front-Ends"
+      ]
+    },
+    "description_chars": 5807,
+    "github_stars": null
+  },
+  {
+    "package": "psycopg2-binary",
+    "scraped_at": "2026-08-24T20:38:22.181891+00:00",
+    "name": "psycopg2-binary",
+    "version": "2.9.12",
+    "summary": "psycopg2 - Python-PostgreSQL Database Adapter",
+    "released": "2026-04-20T23:33:31+0000",
+    "maintainer_count": 1,
+    "license_raw": "GNU Library or Lesser General Public License (LGPL) (LGPL with exceptions)",
+    "requires_raw": "Python >=3.9",
+    "author": "Federico Di Gregorio",
+    "project_links": {
+      "Homepage": "https://psycopg.org/",
+      "Changes": "https://www.psycopg.org/docs/news.html",
+      "Code": "https://github.com/psycopg/psycopg2",
+      "Documentation": "https://www.psycopg.org/docs/",
+      "Download": "https://pypi.org/project/psycopg2/",
+      "Issue Tracker": "https://github.com/psycopg/psycopg2/issues"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: GNU Library or Lesser General Public License (LGPL)"
+      ],
+      "Operating System": [
+        "Microsoft :: Windows",
+        "Unix"
+      ],
+      "Programming Language": [
+        "C",
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "SQL"
+      ],
+      "Topic": [
+        "Database",
+        "Database :: Front-Ends",
+        "Software Development",
+        "Software Development :: Libraries :: Python Modules"
+      ]
+    },
+    "description_chars": 3078,
+    "github_stars": null
+  },
+  {
+    "package": "pymongo",
+    "scraped_at": "2026-08-24T20:38:22.462940+00:00",
+    "name": "pymongo",
+    "version": "4.17.0",
+    "summary": "PyMongo - the Official MongoDB Python driver",
+    "released": "2026-04-20T16:37:20+0000",
+    "maintainer_count": 1,
+    "license_raw": "Apache-2.0 View SPDX License List",
+    "requires_raw": "Python >=3.9",
+    "author": "The MongoDB Python Team",
+    "project_links": {
+      "Source": "https://github.com/mongodb/mongo-python-driver",
+      "Documentation": "https://www.mongodb.com/docs/languages/python/pymongo-driver/current/",
+      "Homepage": "https://www.mongodb.org",
+      "Tracker": "https://jira.mongodb.org/projects/PYTHON/issues"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "Microsoft :: Windows",
+        "POSIX"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Database"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 6189,
+    "github_stars": null
+  },
+  {
+    "package": "redis",
+    "scraped_at": "2026-08-24T20:38:22.734677+00:00",
+    "name": "redis",
+    "version": "8.1.0",
+    "summary": "Python client for Redis database and key-value store",
+    "released": "2026-07-30T08:50:58+0000",
+    "maintainer_count": 3,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Redis Inc.",
+    "project_links": {
+      "Changes": "https://github.com/redis/redis-py/releases",
+      "Code": "https://github.com/redis/redis-py",
+      "Documentation": "https://redis.readthedocs.io/en/latest/",
+      "Homepage": "https://github.com/redis/redis-py",
+      "Issue tracker": "https://github.com/redis/redis-py/issues"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ]
+    },
+    "description_chars": 11947,
+    "github_stars": null
+  },
+  {
+    "package": "boto3",
+    "scraped_at": "2026-08-24T20:38:23.666615+00:00",
+    "name": "boto3",
+    "version": "1.43.79",
+    "summary": "The AWS SDK for Python",
+    "released": "2026-08-24T19:30:12+0000",
+    "maintainer_count": 1,
+    "license_raw": "Apache-2.0",
+    "requires_raw": "Python >=3.10",
+    "author": "Amazon Web Services",
+    "project_links": {
+      "Homepage": "https://github.com/boto/boto3",
+      "Documentation": "https://docs.aws.amazon.com/boto3/latest/",
+      "Source": "https://github.com/boto/boto3"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Natural Language": [
+        "English"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Free Threading :: 2 - Beta"
+      ]
+    },
+    "description_chars": 3983,
+    "github_stars": null
+  },
+  {
+    "package": "celery",
+    "scraped_at": "2026-08-24T20:38:24.299143+00:00",
+    "name": "celery",
+    "version": "5.6.3",
+    "summary": "Distributed Task Queue.",
+    "released": "2026-03-26T12:14:49+0000",
+    "maintainer_count": 5,
+    "license_raw": "BSD-3-Clause",
+    "requires_raw": "Python >=3.9",
+    "author": "Ask Solem",
+    "project_links": {
+      "Homepage": "https://docs.celeryq.dev/",
+      "Changelog": "https://docs.celeryq.dev/en/stable/changelog.html",
+      "Code": "https://github.com/celery/celery",
+      "Documentation": "https://docs.celeryq.dev/en/stable/",
+      "Funding": "https://opencollective.com/celery",
+      "Tracker": "https://github.com/celery/celery/issues"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Framework": [
+        "Celery"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Software Development :: Object Brokering",
+        "System :: Distributed Computing"
+      ]
+    },
+    "description_chars": 11742,
+    "github_stars": null
+  },
+  {
+    "package": "alembic",
+    "scraped_at": "2026-08-24T20:38:24.432730+00:00",
+    "name": "alembic",
+    "version": "1.19.1",
+    "summary": "A database migration tool for SQLAlchemy.",
+    "released": "2026-08-08T16:32:01+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Mike Bayer",
+    "project_links": {
+      "Changelog": "https://alembic.sqlalchemy.org/en/latest/changelog.html",
+      "Documentation": "https://alembic.sqlalchemy.org/en/latest/",
+      "Homepage": "https://alembic.sqlalchemy.org",
+      "Issue Tracker": "https://github.com/sqlalchemy/alembic/issues/",
+      "Source": "https://github.com/sqlalchemy/alembic/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Database :: Front-Ends"
+      ]
+    },
+    "description_chars": 6121,
+    "github_stars": null
+  },
+  {
+    "package": "elasticsearch",
+    "scraped_at": "2026-08-24T20:38:24.546579+00:00",
+    "name": "elasticsearch",
+    "version": "9.5.0",
+    "summary": "Python client for Elasticsearch",
+    "released": "2026-08-04T17:55:54+0000",
+    "maintainer_count": 3,
+    "license_raw": "Apache-2.0 View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://github.com/elastic/elasticsearch-py",
+      "Issue Tracker": "https://github.com/elastic/elasticsearch-py/issues",
+      "Source Code": "https://github.com/elastic/elasticsearch-py",
+      "Documentation": "https://elasticsearch-py.readthedocs.io/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: Apache Software License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ]
+    },
+    "description_chars": 3782,
+    "github_stars": null
+  },
+  {
+    "package": "pytest",
+    "scraped_at": "2026-08-24T20:38:24.674685+00:00",
+    "name": "pytest",
+    "version": "9.1.1",
+    "summary": "pytest: simple powerful testing with Python",
+    "released": "2026-06-19T10:58:31+0000",
+    "maintainer_count": 7,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Brianna Laugher, Bruno Oliveira, Floris Bruynooghe, Freya Bruhin, Holger Krekel, Others (See AUTHORS), Ronny Pfannschmidt",
+    "project_links": {
+      "Source": "https://github.com/pytest-dev/pytest",
+      "Tracker": "https://github.com/pytest-dev/pytest/issues",
+      "Changelog": "https://docs.pytest.org/en/stable/changelog.html",
+      "Contact": "https://docs.pytest.org/en/stable/contact.html",
+      "Funding": "https://docs.pytest.org/en/stable/sponsor.html",
+      "Homepage": "https://docs.pytest.org/en/latest/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "6 - Mature"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "MacOS",
+        "Microsoft :: Windows",
+        "POSIX",
+        "Unix"
+      ],
+      "Programming Language": [
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15"
+      ],
+      "Topic": [
+        "Software Development :: Libraries",
+        "Software Development :: Testing",
+        "Utilities"
+      ]
+    },
+    "description_chars": 4022,
+    "github_stars": null
+  },
+  {
+    "package": "black",
+    "scraped_at": "2026-08-24T20:38:24.917864+00:00",
+    "name": "black",
+    "version": "26.5.1",
+    "summary": "The uncompromising code formatter.",
+    "released": "2026-05-18T16:53:33+0000",
+    "maintainer_count": 5,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "\u0141ukasz Langa",
+    "project_links": {
+      "Changelog": "https://github.com/psf/black/blob/main/CHANGES.md",
+      "Issues": "https://github.com/psf/black/issues",
+      "Repository": "https://github.com/psf/black",
+      "Documentation": "https://black.readthedocs.io/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules",
+        "Software Development :: Quality Assurance"
+      ]
+    },
+    "description_chars": 84258,
+    "github_stars": null
+  },
+  {
+    "package": "flake8",
+    "scraped_at": "2026-08-24T20:38:25.062763+00:00",
+    "name": "flake8",
+    "version": "7.3.0",
+    "summary": "the modular source code checker: pep8 pyflakes and co",
+    "released": "2025-06-20T19:31:34+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT License (MIT)",
+    "requires_raw": "Python >=3.9",
+    "author": "Tarek Ziade",
+    "project_links": {
+      "Homepage": "https://github.com/pycqa/flake8"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Framework": [
+        "Flake8"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules",
+        "Software Development :: Quality Assurance"
+      ]
+    },
+    "description_chars": 2291,
+    "github_stars": null
+  },
+  {
+    "package": "mypy",
+    "scraped_at": "2026-08-24T20:38:25.230893+00:00",
+    "name": "mypy",
+    "version": "2.3.1",
+    "summary": "Optional static typing for Python",
+    "released": "2026-08-15T03:01:23+0000",
+    "maintainer_count": 12,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Jukka Lehtosalo",
+    "project_links": {
+      "Changelog": "https://github.com/python/mypy/blob/master/CHANGELOG.md",
+      "Documentation": "https://mypy.readthedocs.io/en/stable/index.html",
+      "Homepage": "https://www.mypy-lang.org/",
+      "Issues": "https://github.com/python/mypy/issues",
+      "Repository": "https://github.com/python/mypy"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15"
+      ],
+      "Topic": [
+        "Software Development"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 1162,
+    "github_stars": null
+  },
+  {
+    "package": "ruff",
+    "scraped_at": "2026-08-24T20:38:25.480386+00:00",
+    "name": "ruff",
+    "version": "0.16.4",
+    "summary": "An extremely fast Python linter and code formatter, written in Rust.",
+    "released": "2026-08-20T17:43:16+0000",
+    "maintainer_count": 4,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.7",
+    "author": "Astral Software Inc.",
+    "project_links": {
+      "Changelog": "https://github.com/astral-sh/ruff/blob/main/CHANGELOG.md",
+      "Repository": "https://github.com/astral-sh/ruff",
+      "Homepage": "https://docs.astral.sh/ruff",
+      "Documentation": "https://docs.astral.sh/ruff/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3 :: Only",
+        "Python :: 3.7",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Rust"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules",
+        "Software Development :: Quality Assurance"
+      ]
+    },
+    "description_chars": 13669,
+    "github_stars": null
+  },
+  {
+    "package": "tox",
+    "scraped_at": "2026-08-24T20:38:25.747534+00:00",
+    "name": "tox",
+    "version": "4.60.0",
+    "summary": "tox is a generic virtualenv management and test command line tool",
+    "released": "2026-08-13T23:14:25+0000",
+    "maintainer_count": null,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Bern\u00e1t G\u00e1bor",
+    "project_links": {
+      "Source": "https://github.com/tox-dev/tox",
+      "Tracker": "https://github.com/tox-dev/tox/issues",
+      "Documentation": "https://tox.wiki",
+      "Homepage": "https://tox.wiki",
+      "Release Notes": "https://tox.wiki/en/latest/changelog.html"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Framework": [
+        "tox"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "Microsoft :: Windows",
+        "POSIX"
+      ],
+      "Programming Language": [
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15"
+      ],
+      "Topic": [
+        "Software Development :: Libraries",
+        "Software Development :: Testing",
+        "Utilities"
+      ]
+    },
+    "description_chars": 2132,
+    "github_stars": null
+  },
+  {
+    "package": "pre-commit",
+    "scraped_at": "2026-08-24T20:38:56.107060+00:00",
+    "name": "pre-commit",
+    "version": "4.6.2",
+    "summary": "A framework for managing and maintaining multi-language pre-commit hooks.",
+    "released": "2026-08-10T22:07:16+0000",
+    "maintainer_count": 1,
+    "license_raw": "MIT",
+    "requires_raw": "Python >=3.10",
+    "author": "Anthony Sottile",
+    "project_links": {
+      "Homepage": "https://github.com/pre-commit/pre-commit"
+    },
+    "classifiers": {
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ]
+    },
+    "description_chars": 562,
+    "github_stars": null
+  },
+  {
+    "package": "click",
+    "scraped_at": "2026-08-24T20:38:56.189625+00:00",
+    "name": "click",
+    "version": "8.4.2",
+    "summary": "Composable command line interface toolkit",
+    "released": "2026-06-24T17:45:13+0000",
+    "maintainer_count": null,
+    "license_raw": "BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": null,
+    "project_links": {
+      "Source": "https://github.com/pallets/click/",
+      "Changes": "https://click.palletsprojects.com/page/changes/",
+      "Chat": "https://discord.gg/pallets",
+      "Documentation": "https://click.palletsprojects.com/",
+      "Donate": "https://palletsprojects.com/donate"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 2442,
+    "github_stars": null
+  },
+  {
+    "package": "rich",
+    "scraped_at": "2026-08-24T20:38:56.304382+00:00",
+    "name": "rich",
+    "version": "15.0.0",
+    "summary": "Render rich text, tables, progress bars, syntax highlighting, markdown and more to the terminal",
+    "released": "2026-04-12T08:24:00+0000",
+    "maintainer_count": 1,
+    "license_raw": "MIT License (MIT)",
+    "requires_raw": "Python >=3.9.0",
+    "author": "Will McGugan",
+    "project_links": {
+      "Documentation": "https://rich.readthedocs.io/en/latest/",
+      "Homepage": "https://github.com/Textualize/rich"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console"
+      ],
+      "Framework": [
+        "IPython"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "MacOS",
+        "Microsoft :: Windows",
+        "POSIX :: Linux"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 11499,
+    "github_stars": null
+  },
+  {
+    "package": "typer",
+    "scraped_at": "2026-08-24T20:38:56.491083+00:00",
+    "name": "typer",
+    "version": "0.27.1",
+    "summary": "Typer, build great CLIs. Easy to code. Based on Python type hints.",
+    "released": "2026-08-03T14:41:03+0000",
+    "maintainer_count": 1,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Sebasti\u00e1n Ram\u00edrez",
+    "project_links": {
+      "Homepage": "https://github.com/fastapi/typer",
+      "Issues": "https://github.com/fastapi/typer/issues",
+      "Repository": "https://github.com/fastapi/typer",
+      "Changelog": "https://typer.tiangolo.com/release-notes/",
+      "Documentation": "https://typer.tiangolo.com"
+    },
+    "classifiers": {
+      "Development Status": [
+        "4 - Beta"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Information Technology",
+        "System Administrators"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "Software Development",
+        "Software Development :: Libraries",
+        "Software Development :: Libraries :: Application Frameworks",
+        "Software Development :: Libraries :: Python Modules"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 11314,
+    "github_stars": null
+  },
+  {
+    "package": "pydantic",
+    "scraped_at": "2026-08-24T20:38:56.659760+00:00",
+    "name": "pydantic",
+    "version": "2.13.4",
+    "summary": "Data validation using Python type hints",
+    "released": "2026-05-06T13:43:02+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.9",
+    "author": "Samuel Colvin",
+    "project_links": {
+      "Homepage": "https://github.com/pydantic/pydantic",
+      "Source": "https://github.com/pydantic/pydantic",
+      "Changelog": "https://docs.pydantic.dev/latest/changelog/",
+      "Documentation": "https://docs.pydantic.dev",
+      "Funding": "https://github.com/sponsors/samuelcolvin"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Framework": [
+        "Hypothesis",
+        "Pydantic"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Information Technology"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Internet",
+        "Software Development :: Libraries :: Python Modules"
+      ]
+    },
+    "description_chars": 57314,
+    "github_stars": null
+  },
+  {
+    "package": "python-dateutil",
+    "scraped_at": "2026-08-24T20:38:56.775239+00:00",
+    "name": "python-dateutil",
+    "version": "2.9.0.post0",
+    "summary": "Extensions to the standard Python datetime module",
+    "released": "2024-03-01T18:36:18+0000",
+    "maintainer_count": 4,
+    "license_raw": "Apache Software License, BSD License (Dual License)",
+    "requires_raw": "Python !=3.0.*, !=3.1.*, !=3.2.*, >=2.7",
+    "author": "Gustavo Niemeyer",
+    "project_links": {
+      "Homepage": "https://github.com/dateutil/dateutil",
+      "Documentation": "https://dateutil.readthedocs.io/en/stable/",
+      "Source": "https://github.com/dateutil/dateutil"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: Apache Software License",
+        "OSI Approved :: BSD License"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 2",
+        "Python :: 2.7",
+        "Python :: 3",
+        "Python :: 3.3",
+        "Python :: 3.4",
+        "Python :: 3.5",
+        "Python :: 3.6",
+        "Python :: 3.7",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12"
+      ],
+      "Topic": [
+        "Software Development :: Libraries"
+      ]
+    },
+    "description_chars": 5024,
+    "github_stars": null
+  },
+  {
+    "package": "pytz",
+    "scraped_at": "2026-08-24T20:38:56.849280+00:00",
+    "name": "pytz",
+    "version": "2026.3.post1",
+    "summary": "World timezone definitions, modern and historical",
+    "released": "2026-07-25T15:12:05+0000",
+    "maintainer_count": 1,
+    "license_raw": "MIT License (MIT)",
+    "requires_raw": null,
+    "author": null,
+    "project_links": {
+      "Download": "https://pypi.org/project/pytz/",
+      "Issues": "https://github.com/stub42/pytz/issues",
+      "Source": "https://github.com/stub42/pytz.git",
+      "Homepage": "http://pythonhosted.org/pytz"
+    },
+    "classifiers": {
+      "Development Status": [
+        "6 - Mature"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Natural Language": [
+        "English"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 2",
+        "Python :: 2.4",
+        "Python :: 2.5",
+        "Python :: 2.6",
+        "Python :: 2.7",
+        "Python :: 3",
+        "Python :: 3.1",
+        "Python :: 3.2",
+        "Python :: 3.3",
+        "Python :: 3.4",
+        "Python :: 3.5",
+        "Python :: 3.6",
+        "Python :: 3.7",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules"
+      ]
+    },
+    "description_chars": 20672,
+    "github_stars": null
+  },
+  {
+    "package": "pyyaml",
+    "scraped_at": "2026-08-24T20:38:57.019929+00:00",
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "summary": "YAML parser and emitter for Python",
+    "released": "2025-09-25T21:31:46+0000",
+    "maintainer_count": 3,
+    "license_raw": "MIT License (MIT)",
+    "requires_raw": "Python >=3.8",
+    "author": "Kirill Simonov",
+    "project_links": {
+      "Download": "https://pypi.org/project/PyYAML/",
+      "Homepage": "https://pyyaml.org/",
+      "Bug Tracker": "https://github.com/yaml/pyyaml/issues",
+      "CI": "https://github.com/yaml/pyyaml/actions",
+      "Documentation": "https://pyyaml.org/wiki/PyYAMLDocumentation",
+      "Mailing lists": "http://lists.sourceforge.net/lists/listinfo/yaml-core",
+      "Source Code": "https://github.com/yaml/pyyaml"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Cython",
+        "Python",
+        "Python :: 3",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules",
+        "Text Processing :: Markup"
+      ]
+    },
+    "description_chars": 1503,
+    "github_stars": null
+  },
+  {
+    "package": "attrs",
+    "scraped_at": "2026-08-24T20:38:57.115831+00:00",
+    "name": "attrs",
+    "version": "26.1.0",
+    "summary": "Classes Without Boilerplate",
+    "released": "2026-03-19T14:22:23+0000",
+    "maintainer_count": null,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.9",
+    "author": "Hynek Schlawack",
+    "project_links": {
+      "GitHub": "https://github.com/python-attrs/attrs",
+      "Changelog": "https://www.attrs.org/en/stable/changelog.html",
+      "Documentation": "https://www.attrs.org/",
+      "Funding": "https://github.com/sponsors/hynek",
+      "Tidelift": "https://tidelift.com/subscription/pkg/pypi-attrs?utm_source=pypi-attrs&utm_medium=pypi"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Programming Language": [
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 5374,
+    "github_stars": null
+  },
+  {
+    "package": "packaging",
+    "scraped_at": "2026-08-24T20:38:57.168855+00:00",
+    "name": "packaging",
+    "version": "26.3",
+    "summary": "Core utilities for Python packages",
+    "released": "2026-08-04T18:15:27+0000",
+    "maintainer_count": 4,
+    "license_raw": "Apache-2.0 OR BSD-2-Clause View SPDX License List",
+    "requires_raw": "Python >=3.9",
+    "author": "Donald Stufft",
+    "project_links": {
+      "Source": "https://github.com/pypa/packaging",
+      "Documentation": "https://packaging.pypa.io/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15",
+        "Python :: Free Threading :: 4 - Resilient",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Typing": [
+        "Typed"
+      ]
+    },
+    "description_chars": 2718,
+    "github_stars": null
+  },
+  {
+    "package": "setuptools",
+    "scraped_at": "2026-08-24T20:38:57.442929+00:00",
+    "name": "setuptools",
+    "version": "84.0.0",
+    "summary": "Most extensible Python build backend with support for C/C++ extension modules",
+    "released": "2026-08-08T18:27:56+0000",
+    "maintainer_count": 3,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.10",
+    "author": "Python Packaging Authority",
+    "project_links": {
+      "Changelog": "https://setuptools.pypa.io/en/stable/history.html",
+      "Documentation": "https://setuptools.pypa.io/",
+      "Source": "https://github.com/pypa/setuptools"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Programming Language": [
+        "Python :: 3",
+        "Python :: 3 :: Only"
+      ],
+      "Topic": [
+        "Software Development :: Libraries :: Python Modules",
+        "System :: Archiving :: Packaging",
+        "System :: Systems Administration",
+        "Utilities"
+      ]
+    },
+    "description_chars": 1406,
+    "github_stars": null
+  },
+  {
+    "package": "wheel",
+    "scraped_at": "2026-08-24T20:38:57.620143+00:00",
+    "name": "wheel",
+    "version": "0.48.0",
+    "summary": "Command line tool for manipulating wheel files",
+    "released": "2026-08-11T22:02:26+0000",
+    "maintainer_count": 3,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.9",
+    "author": "Daniel Holth",
+    "project_links": {
+      "Issue Tracker": "https://github.com/pypa/wheel/issues",
+      "Source": "https://github.com/pypa/wheel",
+      "Changelog": "https://wheel.readthedocs.io/en/stable/news.html",
+      "Documentation": "https://wheel.readthedocs.io/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14"
+      ],
+      "Topic": [
+        "System :: Archiving :: Packaging"
+      ]
+    },
+    "description_chars": 1981,
+    "github_stars": null
+  },
+  {
+    "package": "virtualenv",
+    "scraped_at": "2026-08-24T20:38:57.748080+00:00",
+    "name": "virtualenv",
+    "version": "21.7.4",
+    "summary": "Virtual Python Environment builder",
+    "released": "2026-08-10T22:54:31+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT View SPDX License List",
+    "requires_raw": "Python >=3.9",
+    "author": null,
+    "project_links": {
+      "Homepage": "https://github.com/pypa/virtualenv",
+      "Source": "https://github.com/pypa/virtualenv",
+      "Tracker": "https://github.com/pypa/virtualenv/issues",
+      "Documentation": "https://virtualenv.pypa.io"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "Microsoft :: Windows",
+        "POSIX"
+      ],
+      "Programming Language": [
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: 3.15",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Software Development :: Libraries",
+        "Software Development :: Testing",
+        "Utilities"
+      ]
+    },
+    "description_chars": 1776,
+    "github_stars": null
+  },
+  {
+    "package": "tqdm",
+    "scraped_at": "2026-08-24T20:38:57.987840+00:00",
+    "name": "tqdm",
+    "version": "4.70.0",
+    "summary": "Fast, Extensible Progress Meter",
+    "released": "2026-07-27T11:33:13+0000",
+    "maintainer_count": 2,
+    "license_raw": "MPL-2.0 AND MIT",
+    "requires_raw": "Python >=3.8",
+    "author": null,
+    "project_links": {
+      "repository": "https://github.com/tqdm/tqdm",
+      "wiki": "https://github.com/tqdm/tqdm/wiki",
+      "changelog": "https://tqdm.github.io/releases",
+      "homepage": "https://tqdm.github.io"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Environment": [
+        "Console",
+        "MacOS X",
+        "Other Environment",
+        "Win32 (MS Windows)",
+        "X11 Applications"
+      ],
+      "Framework": [
+        "IPython",
+        "Jupyter"
+      ],
+      "Intended Audience": [
+        "Developers",
+        "Education",
+        "End Users/Desktop",
+        "Other Audience",
+        "System Administrators"
+      ],
+      "Operating System": [
+        "MacOS",
+        "MacOS :: MacOS X",
+        "Microsoft",
+        "Microsoft :: MS-DOS",
+        "Microsoft :: Windows",
+        "POSIX",
+        "POSIX :: BSD",
+        "POSIX :: BSD :: FreeBSD",
+        "POSIX :: Linux",
+        "POSIX :: SunOS/Solaris",
+        "Unix"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Implementation",
+        "Python :: Implementation :: IronPython",
+        "Python :: Implementation :: PyPy",
+        "Unix Shell"
+      ],
+      "Topic": [
+        "Desktop Environment",
+        "Education :: Computer Aided Instruction (CAI)",
+        "Education :: Testing",
+        "Office/Business",
+        "Other/Nonlisted Topic",
+        "Software Development :: Build Tools",
+        "Software Development :: Libraries",
+        "Software Development :: Libraries :: Python Modules",
+        "Software Development :: Pre-processors",
+        "Software Development :: User Interfaces",
+        "System :: Installation/Setup",
+        "System :: Logging",
+        "System :: Monitoring",
+        "System :: Shells",
+        "Terminals",
+        "Utilities"
+      ]
+    },
+    "description_chars": 40992,
+    "github_stars": null
+  },
+  {
+    "package": "loguru",
+    "scraped_at": "2026-08-24T20:38:58.124542+00:00",
+    "name": "loguru",
+    "version": "0.7.3",
+    "summary": "Python logging made (stupidly) simple",
+    "released": "2024-12-06T11:20:54+0000",
+    "maintainer_count": 1,
+    "license_raw": "MIT License",
+    "requires_raw": "Python <4.0, >=3.5",
+    "author": "Delgan",
+    "project_links": {
+      "Changelog": "https://github.com/Delgan/loguru/blob/master/CHANGELOG.rst",
+      "Homepage": "https://github.com/Delgan/loguru",
+      "Documentation": "https://loguru.readthedocs.io/en/stable/index.html"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Natural Language": [
+        "English"
+      ],
+      "Operating System": [
+        "OS Independent"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.5",
+        "Python :: 3.6",
+        "Python :: 3.7",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "System :: Logging"
+      ]
+    },
+    "description_chars": 14434,
+    "github_stars": null
+  },
+  {
+    "package": "openpyxl",
+    "scraped_at": "2026-08-24T20:38:58.196179+00:00",
+    "name": "openpyxl",
+    "version": "3.1.5",
+    "summary": "A Python library to read/write Excel 2010 xlsx/xlsm files",
+    "released": "2024-06-28T14:03:41+0000",
+    "maintainer_count": 2,
+    "license_raw": "MIT License (MIT)",
+    "requires_raw": "Python >=3.8",
+    "author": "See AUTHORS",
+    "project_links": {
+      "Homepage": "https://openpyxl.readthedocs.io",
+      "Documentation": "https://openpyxl.readthedocs.io/en/stable/",
+      "Source": "https://foss.heptapod.net/openpyxl/openpyxl",
+      "Tracker": "https://foss.heptapod.net/openpyxl/openpyxl/-/issues"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "License": [
+        "OSI Approved :: MIT License"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "Microsoft :: Windows",
+        "POSIX"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3.6",
+        "Python :: 3.7",
+        "Python :: 3.8",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11"
+      ]
+    },
+    "description_chars": 1677,
+    "github_stars": null
+  },
+  {
+    "package": "cryptography",
+    "scraped_at": "2026-08-24T20:38:58.415345+00:00",
+    "name": "cryptography",
+    "version": "50.0.0",
+    "summary": "cryptography is a package which provides cryptographic recipes and primitives to Python developers.",
+    "released": "2026-07-31T14:23:33+0000",
+    "maintainer_count": 1,
+    "license_raw": "Apache-2.0 OR BSD-3-Clause View SPDX License List",
+    "requires_raw": "Python !=3.9.0, !=3.9.1, >=3.9",
+    "author": "The Python Cryptographic Authority and individual contributors",
+    "project_links": {
+      "homepage": "https://github.com/pyca/cryptography",
+      "issues": "https://github.com/pyca/cryptography/issues",
+      "source": "https://github.com/pyca/cryptography/",
+      "changelog": "https://cryptography.io/en/latest/changelog/",
+      "documentation": "https://cryptography.io/"
+    },
+    "classifiers": {
+      "Development Status": [
+        "5 - Production/Stable"
+      ],
+      "Intended Audience": [
+        "Developers"
+      ],
+      "Natural Language": [
+        "English"
+      ],
+      "Operating System": [
+        "MacOS :: MacOS X",
+        "Microsoft :: Windows",
+        "POSIX",
+        "POSIX :: BSD",
+        "POSIX :: Linux"
+      ],
+      "Programming Language": [
+        "Python",
+        "Python :: 3",
+        "Python :: 3 :: Only",
+        "Python :: 3.9",
+        "Python :: 3.10",
+        "Python :: 3.11",
+        "Python :: 3.12",
+        "Python :: 3.13",
+        "Python :: 3.14",
+        "Python :: Free Threading :: 3 - Stable",
+        "Python :: Implementation :: CPython",
+        "Python :: Implementation :: PyPy"
+      ],
+      "Topic": [
+        "Security :: Cryptography"
+      ]
+    },
+    "description_chars": 2780,
+    "github_stars": null
+  }
+]
